@@ -1,0 +1,15 @@
+name: CommandFilter
+version: '1.0'
+main: org.koishio.commandFilter.CommandFilter
+api-version: '1.21'
+
+permissions:
+  commandfilter.use:
+    description: Allows using the commandFilter commands
+    default: op
+  commandfilter.bypass:
+    description: Allows bypassing command filtering
+    default: op
+  commandfilter.reload:
+    description: Allows using reload commands
+    default: op

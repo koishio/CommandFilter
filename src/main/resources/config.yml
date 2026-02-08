@@ -1,0 +1,28 @@
+# CommandFilter Configuration
+
+# Debug mode (shows detailed logs)
+debug: false
+
+# Is Case Sensitive?
+case-sensitive: true
+
+# when exact-match is true, if your blacklist contains key "abc", and your command list has "abc" and "plugin:abc"
+# then "plugin:abc" will not be filtered, unless your blacklist contains key "plugin:abc"
+# when exact-match is false, both will be filtered if blacklist contains key "abc"
+exact-match: true
+
+# Whitelist of commands
+whitelist-commands:
+  - say
+
+# Whitelist of namespaces
+whitelist-namespaces:
+  - minecraft
+
+# Commands to hide/replace (these will be replaced with harmless commands)
+hidden-commands:
+  - me
+
+# Namespaces to hide/replace
+hidden-namespaces:
+  - luckperms
